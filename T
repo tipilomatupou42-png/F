@@ -1,0 +1,6 @@
+variable_name: string, default:req
+repeat: boolean
+token_id: required, string
+sorting: string
+query: string
+max: int, default:100, max:1000
